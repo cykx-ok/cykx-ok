@@ -1,4 +1,4 @@
-[![菜鱼 · cykx — Local-first software](./banner.gif)](https://cykx-ok.github.io/)
+[![菜鱼 · cykx — 薄荷色小鱼游过深蓝星海](./banner.svg)](https://cykx-ok.github.io/)
 
 ## 你好，我是 菜鱼 · cykx
 
@@ -6,14 +6,16 @@
 
 I build local-first tools for desktop and mobile, and write about what I learn along the way.
 
-**[菜鱼博客 · Journal](https://cykx-ok.github.io/)**　/　[全部仓库 · Repositories](https://github.com/cykx-ok?tab=repositories)
+小鱼轻游，星光错落闪烁，水纹缓慢起伏。这是我给工具们画的签名。
+
+**[菜鱼博客 · Journal](https://cykx-ok.github.io/)**　/　[作品仓库](https://github.com/cykx-ok?tab=repositories)　/　[菜鱼星海 · 设计规范](./DESIGN.md)
 
 ## 作品与学习 · Projects & Learning
 
 <p align="center">
   <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg" alt="Photo Index · 端侧智能相册"></a>
   <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg" alt="Calendar Helper · 双端日历"></a>
-  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="Interview Board · 面试看板"></a>
+  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="菜鱼面试小助手"></a>
   <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg" alt="学习文件 · Learning Archive"></a>
 </p>
 
@@ -27,7 +29,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 <!-- projects:start -->
 - [日历小帮手](https://github.com/cykx-ok/calendar_helper) · [v2.5](https://github.com/cykx-ok/calendar_helper/releases/tag/v2.5)
-- [面试记录小助手](https://github.com/cykx-ok/interview-board-mac) · 暂无发布版本
+- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · 暂无发布版本
 - [相册小帮手](https://github.com/cykx-ok/photo-index) · [v0.6.5](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.5)
 - [菜鱼博客](https://github.com/cykx-ok/cykx-ok.github.io) · 暂无发布版本
 <!-- projects:end -->

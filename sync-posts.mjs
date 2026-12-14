@@ -47,7 +47,8 @@ function versions(projects) {
       throw new Error('Invalid project');
     }
     const url = `https://github.com/cykx-ok/${repo}`;
-    const project = `- [${label(name)}](${url})`;
+    const displayName = repo === 'interview-board-mac' ? '菜鱼面试小助手' : name;
+    const project = `- [${label(displayName)}](${url})`;
     if (!releases.length) return `${project} · 暂无发布版本`;
     const [latest] = releases;
     timestamp(latest.date);
