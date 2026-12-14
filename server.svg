@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="204" viewBox="0 0 600 204">
+  <rect width="600" height="204" rx="24" fill="#172039"/>
+  <g font-family="Arial, sans-serif">
+    <text x="34" y="52" font-size="20" letter-spacing="3" fill="#8dcaff">04 / NETWORKING</text>
+    <text x="32" y="114" font-size="43" font-weight="bold" fill="#f6f7ff">Web Server</text>
+    <text x="34" y="164" font-size="26" fill="#c0cbe0">C++ · EventLoop</text>
+  </g>
+  <circle cx="499" cy="102" r="76" fill="#223957"/>
+  <g stroke="#8dcaff" stroke-width="5" fill="none" stroke-linecap="round">
+    <rect x="452" y="62" width="94" height="32" rx="8"/><rect x="452" y="110" width="94" height="32" rx="8"/>
+    <path d="M469 78h2m15 0h2m-19 48h2m15 0h2m23-48h18m-18 48h18"/>
+  </g>
+</svg>

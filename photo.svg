@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="204" viewBox="0 0 600 204">
+  <rect width="600" height="204" rx="24" fill="#172039"/>
+  <g font-family="Arial, sans-serif">
+    <text x="34" y="52" font-size="20" letter-spacing="3" fill="#83e8d0">01 / ON-DEVICE AI</text>
+    <text x="32" y="114" font-size="43" font-weight="bold" fill="#f6f7ff">Photo Index</text>
+    <text x="34" y="164" font-size="26" fill="#c0cbe0">Flutter · C++ · OCR</text>
+  </g>
+  <circle cx="499" cy="102" r="76" fill="#203e4b"/>
+  <g stroke="#83e8d0" stroke-width="5" fill="none" stroke-linejoin="round">
+    <rect x="451" y="63" width="96" height="78" rx="12"/>
+    <path d="M452 121l28-27 28 27 16-16 22 21"/>
+  </g>
+  <circle cx="518" cy="85" r="9" fill="#ffcb8d"/>
+</svg>

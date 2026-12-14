@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="204" viewBox="0 0 600 204">
+  <rect width="600" height="204" rx="24" fill="#172039"/>
+  <g font-family="Arial, sans-serif">
+    <text x="34" y="52" font-size="20" letter-spacing="3" fill="#ffbe90">02 / DAILY TOOLS</text>
+    <text x="32" y="114" font-size="43" font-weight="bold" fill="#f6f7ff">Calendar Helper</text>
+    <text x="34" y="164" font-size="26" fill="#c0cbe0">Kotlin · Swift</text>
+  </g>
+  <circle cx="499" cy="102" r="76" fill="#413143"/>
+  <g stroke="#ffbe90" stroke-width="5" fill="none" stroke-linecap="round">
+    <rect x="456" y="65" width="86" height="82" rx="12"/>
+    <path d="M456 89h86M478 55v20m42-20v20m-39 40 12 12 24-24"/>
+  </g>
+</svg>
