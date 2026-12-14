@@ -13,9 +13,9 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 作品与学习 · Projects & Learning
 
 <p align="center">
-  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg" alt="Photo Index · 端侧智能相册"></a>
-  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg" alt="Calendar Helper · 双端日历"></a>
-  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="菜鱼面试小助手"></a>
+  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg" alt="端侧智能相册 · Photo Index"></a>
+  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg" alt="双端日历 · Calendar Helper"></a>
+  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="菜鱼面试小助手 · Interview Board"></a>
   <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg" alt="学习文件 · Learning Archive"></a>
 </p>
 
