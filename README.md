@@ -8,13 +8,13 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 **[个人站 · Notes & experiments](https://cykx-ok.github.io/)**　/　[全部仓库 · Repositories](https://github.com/cykx-ok?tab=repositories)
 
-## 作品 · Selected work
+## 作品与学习 · Projects & Learning
 
 <p align="center">
   <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg" alt="Photo Index · 端侧智能相册"></a>
   <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg" alt="Calendar Helper · 双端日历"></a>
   <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="Interview Board · 面试看板"></a>
-  <a href="https://github.com/cykx-ok/web_server"><img width="49%" src="./server.svg" alt="Web Server · C++ 网络编程"></a>
+  <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg" alt="学习文件 · Learning Archive"></a>
 </p>
 
 ## 最新文章 · Writing
