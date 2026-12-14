@@ -23,7 +23,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 我在这里写下每个工具的起点、实现和取舍。下面是首页录屏：进[博客](https://cykx-ok.github.io/)后按 `D`，或点右上角的月亮，就能在星夜和白天之间切换。
 
-[![菜鱼博客首页：暗夜与白天主题切换](https://raw.githubusercontent.com/cykx-ok/cykx-ok.github.io/main/screenshots/preview.gif)](https://cykx-ok.github.io/)
+[![菜鱼博客首页：暗夜与白天主题切换](https://raw.githubusercontent.com/cykx-ok/cykx-ok.github.io/main/screenshots/preview.gif?v=2)](https://cykx-ok.github.io/)
 
 ## 项目版本 · Releases
 
