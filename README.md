@@ -13,15 +13,15 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 作品与学习 · Projects & Learning
 
 <p align="center">
-  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg" alt="端侧智能相册 · Photo Index"></a>
-  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg" alt="双端日历 · Calendar Helper"></a>
-  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg" alt="菜鱼面试小助手 · Interview Board"></a>
-  <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg" alt="学习文件 · Learning Archive"></a>
+  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg?v=2" alt="端侧智能相册 · Photo Index"></a>
+  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg?v=2" alt="双端日历 · Calendar Helper"></a>
+  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg?v=2" alt="菜鱼面试小助手 · Interview Board"></a>
+  <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg?v=2" alt="学习文件 · Learning Archive"></a>
 </p>
 
 ## 菜鱼博客 · Journal
 
-我在这里写下每个工具的起点、实现和取舍。点小鱼进入博客，按 `D` 在星夜和白天之间切换。
+我在这里写下每个工具的起点、实现和取舍。下面是首页录屏：进[博客](https://cykx-ok.github.io/)后按 `D`，或点右上角的月亮，就能在星夜和白天之间切换。
 
 [![菜鱼博客首页：暗夜与白天主题切换](https://raw.githubusercontent.com/cykx-ok/cykx-ok.github.io/main/screenshots/preview.gif)](https://cykx-ok.github.io/)
 
