@@ -13,8 +13,8 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 作品与学习 · Projects & Learning
 
 <p align="center">
-  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg?v=2" alt="端侧智能相册 · Photo Index"></a>
-  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg?v=2" alt="双端日历 · Calendar Helper"></a>
+  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg?v=3" alt="菜鱼照片小助手 · Photo Index"></a>
+  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg?v=3" alt="菜鱼日历小助手 · Calendar Helper"></a>
   <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg?v=2" alt="菜鱼面试小助手 · Interview Board"></a>
   <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg?v=2" alt="学习文件 · Learning Archive"></a>
 </p>
@@ -49,6 +49,6 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 ## 交流 · Feedback
 
-遇到问题，欢迎先搜一下对应仓库的 Issues。如果还没人提过，可以带上系统版本、应用版本、复现步骤和预期结果。截图里的照片、日程和面试记录记得先打码。
+遇到问题，欢迎先搜一下对应仓库的 Issues。如果还没人提过，请带上系统版本、应用版本、复现步骤和预期结果。截图里的照片、日程和面试记录记得先打码。
 
 Feedback in English or Chinese is welcome. Please use the relevant repository’s Issues and leave out personal data.
