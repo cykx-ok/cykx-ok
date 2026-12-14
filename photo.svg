@@ -2,7 +2,7 @@
   <rect width="600" height="204" rx="24" fill="#172039"/>
   <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
     <text x="34" y="52" font-size="19" letter-spacing="3" fill="#83e8d0">01 / ON-DEVICE AI</text>
-    <text x="32" y="110" font-size="36" font-weight="bold" fill="#f6f7ff">端侧智能相册</text>
+    <text x="32" y="110" font-size="36" font-weight="bold" fill="#f6f7ff">菜鱼照片小助手</text>
     <text x="34" y="146" font-size="21" fill="#83e8d0">Photo Index</text>
     <text x="34" y="180" font-size="15" fill="#9fb0cc">Flutter · C++ · OCR</text>
   </g>

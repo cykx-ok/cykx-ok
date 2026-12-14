@@ -2,7 +2,7 @@
   <rect width="600" height="204" rx="24" fill="#172039"/>
   <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
     <text x="34" y="52" font-size="19" letter-spacing="3" fill="#ffbe90">02 / DAILY TOOLS</text>
-    <text x="32" y="110" font-size="36" font-weight="bold" fill="#f6f7ff">双端日历</text>
+    <text x="32" y="110" font-size="36" font-weight="bold" fill="#f6f7ff">菜鱼日历小助手</text>
     <text x="34" y="146" font-size="21" fill="#ffbe90">Calendar Helper</text>
     <text x="34" y="180" font-size="15" fill="#9fb0cc">Kotlin · Swift</text>
   </g>
