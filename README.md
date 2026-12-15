@@ -23,21 +23,28 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 项目版本 · Releases
 
 <!-- projects:start -->
-- [日历小帮手](https://github.com/cykx-ok/calendar_helper) · [v2.5](https://github.com/cykx-ok/calendar_helper/releases/tag/v2.5)
-- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · 暂无发布版本
-- [相册小帮手](https://github.com/cykx-ok/photo-index) · [v0.6.5](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.5)
+- [菜鱼日历小助手](https://github.com/cykx-ok/calendar_helper) · [v3.3](https://github.com/cykx-ok/calendar_helper/releases/tag/v3.3)
+- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.6.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.6.0)
+- [菜鱼照片小助手](https://github.com/cykx-ok/photo-index) · [v0.6.6](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.6)
 - [菜鱼博客](https://github.com/cykx-ok/cykx-ok.github.io) · 暂无发布版本
+- [菜鱼小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.4.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.4.0)
 <!-- projects:end -->
 
 [查看全部项目 →](https://cykx-ok.github.io/#projects)
 
-## 最新文章 · Writing
+## 博客文章 · Writing
 
 <!-- posts:start -->
-- `2026-12-14`　[日历小帮手：把农历生日和没做完的事放回桌面](https://cykx-ok.github.io/posts/5/)
-- `2026-12-14`　[面试记录小助手：同一家公司面了两条业务线，怎么记？](https://cykx-ok.github.io/posts/6/)
-- `2026-12-14`　[相册小帮手：用票根上的几个字，找回去年的照片](https://cykx-ok.github.io/posts/7/)
-- `2026-12-14`　[这个博客是怎么写的：从浏览器里的一篇草稿到 GitHub Pages](https://cykx-ok.github.io/posts/8/)
+- `2026-12-15`　[菜鱼日历小助手](https://cykx-ok.github.io/posts/13/)
+- `2026-12-15`　[桌面卡片 3.3：每一行都有日期，装不下就翻页](https://cykx-ok.github.io/posts/14/)
+- `2026-12-15`　[菜鱼面试小助手：手机端第二轮，面板沉底、极简 28dp](https://cykx-ok.github.io/posts/11/)
+- `2026-12-14`　[三个外壳，一套引擎：照片助手为什么三端都自己写](https://cykx-ok.github.io/posts/12/)
+- `2026-12-14`　[一套界面，三个平台：菜鱼日历小助手为什么三端都自己做](https://cykx-ok.github.io/posts/15/)
+- `2026-12-14`　[菜鱼小助手：把每一次敲击，喂给菜单栏里的一条鱼](https://cykx-ok.github.io/posts/10/)
+- `2026-12-14`　[三端一起发：菜鱼日历小助手 v3.0](https://cykx-ok.github.io/posts/9/)
+- `2026-12-14`　[给农历生日做一张桌面卡片：菜鱼日历小帮手 v2.5](https://cykx-ok.github.io/posts/5/)
+- `2026-12-14`　[用票根上的几个字，找回去年的照片](https://cykx-ok.github.io/posts/7/)
+- `2026-12-14`　[4470 行 HTML，拆成 28 个文件之后](https://cykx-ok.github.io/posts/8/)
 <!-- posts:end -->
 
 [在菜鱼博客阅读全部文章 →](https://cykx-ok.github.io/#articles) · [订阅 RSS](https://cykx-ok.github.io/feed.xml)

@@ -33,12 +33,12 @@ function timestamp(date) {
 }
 
 function articles(posts) {
-  const published = posts.filter(post => post.draft === false);
+  const published = posts.filter(post => post.draft === false || post.draft === undefined);
   if (!published.length) throw new Error('No published posts');
   return published.map(({ date, id, title }) => {
     if (!Number.isSafeInteger(id) || id < 1 || date.length !== 10) throw new Error('Invalid post');
     return { time: timestamp(date), line: `- \`${date}\`　[${label(title)}](${site}/posts/${id}/)` };
-  }).sort((first, second) => second.time - first.time).slice(0, 5).map(post => post.line);
+  }).sort((first, second) => second.time - first.time).map(post => post.line);
 }
 
 function versions(projects) {
