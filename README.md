@@ -24,7 +24,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 <!-- projects:start -->
 - [菜鱼日历小助手](https://github.com/cykx-ok/calendar_helper) · [v3.3](https://github.com/cykx-ok/calendar_helper/releases/tag/v3.3)
-- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.6.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.6.0)
+- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.7.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.7.0)
 - [菜鱼照片小助手](https://github.com/cykx-ok/photo-index) · [v0.6.6](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.6)
 - [菜鱼博客](https://github.com/cykx-ok/cykx-ok.github.io) · 暂无发布版本
 - [菜鱼小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.4.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.4.0)
@@ -39,7 +39,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 <!-- posts:start -->
 - `2026-12-15`　[菜鱼日历小助手](https://cykx-ok.github.io/posts/13/)
 - `2026-12-15`　[桌面卡片 3.3：每一行都有日期，装不下就翻页](https://cykx-ok.github.io/posts/14/)
-- `2026-12-15`　[菜鱼面试小助手：手机端第二轮，面板沉底、极简 28dp](https://cykx-ok.github.io/posts/11/)
+- `2026-12-15`　[菜鱼面试小助手 1.7：从预约、跟进到复盘](https://cykx-ok.github.io/posts/11/)
 - `2026-12-14`　[三个外壳，一套引擎：照片助手为什么三端都自己写](https://cykx-ok.github.io/posts/12/)
 - `2026-12-14`　[一套界面，三个平台：菜鱼日历小助手为什么三端都自己做](https://cykx-ok.github.io/posts/15/)
 - `2026-12-14`　[菜鱼小助手：把每一次敲击，喂给菜单栏里的一条鱼](https://cykx-ok.github.io/posts/10/)
