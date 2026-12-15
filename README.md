@@ -30,6 +30,8 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 - [菜鱼小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.4.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.4.0)
 <!-- projects:end -->
 
+🐟 菜鱼照片小助手：手机空间不够，先把照片和视频备份到电脑。查看[新版源码与演示](https://github.com/cykx-ok/photo-index)；当前可下载的三端安装包仍为 [v0.6.6](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.6)。
+
 [查看全部项目 →](https://cykx-ok.github.io/#projects)
 
 ## 博客文章 · Writing
