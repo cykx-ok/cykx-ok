@@ -28,9 +28,9 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 <!-- projects:start -->
 - [菜鱼 Mac 小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.5.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.5.0)
-- [菜鱼照片小助手](https://github.com/cykx-ok/photo-index) · [v0.6.12](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.12)
-- [菜鱼日历小助手](https://github.com/cykx-ok/calendar_helper) · [v3.4.0](https://github.com/cykx-ok/calendar_helper/releases/tag/v3.4.0)
-- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.7.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.7.0)
+- [菜鱼照片小助手](https://github.com/cykx-ok/photo-index) · [v0.6.13](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.13)
+- [菜鱼日历小助手](https://github.com/cykx-ok/calendar_helper) · [v3.13.0](https://github.com/cykx-ok/calendar_helper/releases/tag/v3.13.0)
+- [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.11.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.11.0)
 - [菜鱼博客](https://github.com/cykx-ok/cykx-ok.github.io) · 暂无发布版本
 <!-- projects:end -->
 
