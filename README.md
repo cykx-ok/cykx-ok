@@ -27,7 +27,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 项目版本 · Releases
 
 <!-- projects:start -->
-- [菜鱼 Mac 小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.5.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.5.0)
+- [菜鱼 Mac 小助手](https://github.com/cykx-ok/caiyu-mac) · [v0.9.0](https://github.com/cykx-ok/caiyu-mac/releases/tag/v0.9.0)
 - [菜鱼照片小助手](https://github.com/cykx-ok/photo-index) · [v0.6.13](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.13)
 - [菜鱼日历小助手](https://github.com/cykx-ok/calendar_helper) · [v3.13.0](https://github.com/cykx-ok/calendar_helper/releases/tag/v3.13.0)
 - [菜鱼面试小助手](https://github.com/cykx-ok/interview-board-mac) · [v1.11.0](https://github.com/cykx-ok/interview-board-mac/releases/tag/v1.11.0)
@@ -41,9 +41,9 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 ## 博客文章 · Writing
 
 <!-- posts:start -->
+- `2026-12-17`　[屏幕上沿有一条鱼：菜鱼 Mac 小助手](https://cykx-ok.github.io/posts/10/)
 - `2026-12-15`　[妈妈的生日，每年落在不同的一格](https://cykx-ok.github.io/posts/13/)
 - `2026-12-15`　[周三那场二面，从周一伸出一条线](https://cykx-ok.github.io/posts/11/)
-- `2026-12-14`　[屏幕上沿有一条鱼：菜鱼 Mac 小助手](https://cykx-ok.github.io/posts/10/)
 - `2026-12-14`　[换了手机，那几秒还在吗？](https://cykx-ok.github.io/posts/7/)
 - `2026-12-14`　[把首页上最亮的那个按钮拿掉](https://cykx-ok.github.io/posts/8/)
 <!-- posts:end -->
