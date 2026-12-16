@@ -12,12 +12,12 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 
 ## 作品与学习 · Projects & Learning
 
-<a href="https://github.com/cykx-ok/caiyu-mac"><img width="100%" src="./assistant.svg" alt="菜鱼 Mac 小助手 · macOS 菜单栏工具与键盘鱼塘"></a>
+<a href="https://github.com/cykx-ok/caiyu-mac"><img width="100%" src="./assistant.svg?v=5" alt="菜鱼 Mac 小助手 · macOS 菜单栏工具与键盘鱼塘"></a>
 
 <p align="center">
-  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg?v=4" alt="菜鱼照片小助手 · Photo Index"></a>
-  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg?v=3" alt="菜鱼日历小助手 · Calendar Helper"></a>
-  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg?v=2" alt="菜鱼面试小助手 · Interview Board"></a>
+  <a href="https://github.com/cykx-ok/photo-index"><img width="49%" src="./photo.svg?v=5" alt="菜鱼照片小助手 · Photo Index"></a>
+  <a href="https://github.com/cykx-ok/calendar_helper"><img width="49%" src="./calendar.svg?v=5" alt="菜鱼日历小助手 · Calendar Helper"></a>
+  <a href="https://github.com/cykx-ok/interview-board-mac"><img width="49%" src="./board.svg?v=5" alt="菜鱼面试小助手 · Interview Board"></a>
   <a href="https://github.com/cykx-ok/cykx-ok/tree/main/learning"><img width="49%" src="./learning.svg?v=2" alt="学习文件 · Learning Archive"></a>
   <a href="https://cykx-ok.github.io/"><img width="100%" src="./blog.svg?v=1" alt="菜鱼博客 · Caiyu Journal"></a>
 </p>
@@ -34,7 +34,7 @@ I build local-first tools for desktop and mobile, and write about what I learn a
 - [菜鱼博客](https://github.com/cykx-ok/cykx-ok.github.io) · 暂无发布版本
 <!-- projects:end -->
 
-🐟 菜鱼照片小助手：手机空间不够，先把照片和视频备份到电脑。查看[新版源码与演示](https://github.com/cykx-ok/photo-index)；当前可下载的三端安装包为 [v0.6.12](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.12)。
+<img src="./photo-index-icon.png" width="24" alt=""> 菜鱼照片小助手：手机空间不够，先把照片和视频备份到电脑。查看[新版源码与演示](https://github.com/cykx-ok/photo-index)；当前可下载的三端安装包为 [v0.6.12](https://github.com/cykx-ok/photo-index/releases/tag/v0.6.12)。
 
 [查看全部项目 →](https://cykx-ok.github.io/#projects)
 
