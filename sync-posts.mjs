@@ -32,8 +32,9 @@ function timestamp(date) {
   return Date.parse(date);
 }
 
-function articles(posts) {
-  const published = posts.filter(post => post.draft === false || post.draft === undefined);
+function articles(posts, projects) {
+  const featured = new Set(projects.map(project => project.postId));
+  const published = posts.filter(post => featured.has(post.id) && (post.draft === false || post.draft === undefined));
   if (!published.length) throw new Error('No published posts');
   return published.map(({ date, id, title }) => {
     if (!Number.isSafeInteger(id) || id < 1 || date.length !== 10) throw new Error('Invalid post');
@@ -81,7 +82,7 @@ const sections = ['posts', 'projects'].map(name => section(original, name))
 if (sections[1].to >= sections[0].from) throw new Error('Overlapping markers');
 
 const [posts, projects] = await Promise.all([load('site'), load('projects')]);
-const content = { posts: articles(posts), projects: versions(projects) };
+const content = { posts: articles(posts, projects), projects: versions(projects) };
 let updated = original;
 for (const { name, from, to, newline } of sections) {
   updated = updated.slice(0, from) + newline + content[name].join(newline) + newline + updated.slice(to);
